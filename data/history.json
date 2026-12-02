@@ -1,5 +1,5515 @@
 [
   {
+    "symbol": "CUB",
+    "ticker": "CUB.NS",
+    "date": "2026-12-02",
+    "Open": 230.10000610351562,
+    "High": 236.7899932861328,
+    "Low": 227.60000610351562,
+    "Close": 236.00999450683594,
+    "sma44": 226.76863583651456,
+    "sma100": 224.56380020141603,
+    "sma200": 210.8075378417969,
+    "sma44_10d": 224.62590928511187,
+    "distanceFrom44": 0.36661607278019037,
+    "buyDistanceFrom44": 0.36661607278019037,
+    "signal": "BUY",
+    "buy": true,
+    "sell": false,
+    "buyChecks": {
+      "44 SMA rising": true,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": true,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": true,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": false
+    }
+  },
+  {
+    "symbol": "AIAENG",
+    "ticker": "AIAENG.NS",
+    "date": "2026-12-02",
+    "Open": 3250.0,
+    "High": 3298.800048828125,
+    "Low": 3250.0,
+    "Close": 3276.699951171875,
+    "sma44": 3532.9295265891337,
+    "sma100": 4025.9269921875,
+    "sma200": 4043.238503417969,
+    "sma44_10d": 3672.7681607333097,
+    "distanceFrom44": -8.00835466600116,
+    "buyDistanceFrom44": -8.00835466600116,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "APLAPOLLO",
+    "ticker": "APLAPOLLO.NS",
+    "date": "2026-12-02",
+    "Open": 1675.0,
+    "High": 1675.0,
+    "Low": 1582.5,
+    "Close": 1625.5999755859375,
+    "sma44": 2061.7431862571025,
+    "sma100": 2047.7880065917968,
+    "sma200": 2007.921000366211,
+    "sma44_10d": 2161.6863736239347,
+    "distanceFrom44": -23.244562632804065,
+    "buyDistanceFrom44": -23.244562632804065,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "AWL",
+    "ticker": "AWL.NS",
+    "date": "2026-12-02",
+    "Open": 168.0,
+    "High": 168.3000030517578,
+    "Low": 165.3300018310547,
+    "Close": 165.49000549316406,
+    "sma44": 173.44250072132456,
+    "sma100": 182.69120025634766,
+    "sma200": 186.50690017700197,
+    "sma44_10d": 176.979999889027,
+    "distanceFrom44": -4.677341975888871,
+    "buyDistanceFrom44": -4.677341975888871,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "AADHARHFC",
+    "ticker": "AADHARHFC.NS",
+    "date": "2026-12-02",
+    "Open": 430.3999938964844,
+    "High": 431.8500061035156,
+    "Low": 421.1000061035156,
+    "Close": 427.0,
+    "sma44": 436.0170461481268,
+    "sma100": 465.4990005493164,
+    "sma200": 472.6527500915527,
+    "sma44_10d": 444.0863640525124,
+    "distanceFrom44": -3.4212057020228115,
+    "buyDistanceFrom44": -3.4212057020228115,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "AARTIIND",
+    "ticker": "AARTIIND.NS",
+    "date": "2026-12-02",
+    "Open": 444.1000061035156,
+    "High": 445.8500061035156,
+    "Low": 437.75,
+    "Close": 445.29998779296875,
+    "sma44": 459.98976828835225,
+    "sma100": 483.35949951171875,
+    "sma200": 469.4352502441406,
+    "sma44_10d": 469.38067904385656,
+    "distanceFrom44": -4.834839777221067,
+    "buyDistanceFrom44": -4.834839777221067,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "AAVAS",
+    "ticker": "AAVAS.NS",
+    "date": "2026-12-02",
+    "Open": 1107.0,
+    "High": 1113.800048828125,
+    "Low": 1090.800048828125,
+    "Close": 1095.0999755859375,
+    "sma44": 1153.6181751598012,
+    "sma100": 1273.034002685547,
+    "sma200": 1295.5485021972656,
+    "sma44_10d": 1194.7045426802201,
+    "distanceFrom44": -5.445313508776383,
+    "buyDistanceFrom44": -5.445313508776383,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "ADANIENSOL",
+    "ticker": "ADANIENSOL.NS",
+    "date": "2026-12-02",
+    "Open": 1347.0,
+    "High": 1366.699951171875,
+    "Low": 1333.5,
+    "Close": 1356.0,
+    "sma44": 1364.3659113103693,
+    "sma100": 1469.5040002441406,
+    "sma200": 1363.874751586914,
+    "sma44_10d": 1356.4863614169035,
+    "distanceFrom44": -2.262289834017106,
+    "buyDistanceFrom44": -2.262289834017106,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": true,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "ADANIENT",
+    "ticker": "ADANIENT.NS",
+    "date": "2026-12-02",
+    "Open": 2624.0,
+    "High": 2636.10009765625,
+    "Low": 2576.300048828125,
+    "Close": 2615.199951171875,
+    "sma44": 2685.4659035422587,
+    "sma100": 2879.6059985351562,
+    "sma200": 2663.003998413086,
+    "sma44_10d": 2754.8227206143465,
+    "distanceFrom44": -4.065062027789623,
+    "buyDistanceFrom44": -4.065062027789623,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "ADANIGREEN",
+    "ticker": "ADANIGREEN.NS",
+    "date": "2026-12-02",
+    "Open": 1221.0,
+    "High": 1238.0,
+    "Low": 1215.0,
+    "Close": 1220.5999755859375,
+    "sma44": 1322.5409074263139,
+    "sma100": 1344.1389990234375,
+    "sma200": 1270.749499206543,
+    "sma44_10d": 1311.0409046519887,
+    "distanceFrom44": -8.131386093424531,
+    "buyDistanceFrom44": -8.131386093424531,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": true,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "ADANIPOWER",
+    "ticker": "ADANIPOWER.NS",
+    "date": "2026-12-02",
+    "Open": 200.5,
+    "High": 202.35000610351562,
+    "Low": 196.52999877929688,
+    "Close": 198.0500030517578,
+    "sma44": 198.05999998612836,
+    "sma100": 204.45650009155273,
+    "sma200": 198.25950035095215,
+    "sma44_10d": 197.88659113103694,
+    "distanceFrom44": -0.7724937932639842,
+    "buyDistanceFrom44": -0.7724937932639842,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": true,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "ATGL",
+    "ticker": "ATGL.NS",
+    "date": "2026-12-02",
+    "Open": 549.7000122070312,
+    "High": 553.2000122070312,
+    "Low": 545.0499877929688,
+    "Close": 548.25,
+    "sma44": 565.9568231756037,
+    "sma100": 613.6320031738281,
+    "sma200": 614.1267515563965,
+    "sma44_10d": 578.3772777210582,
+    "distanceFrom44": -3.694068968958797,
+    "buyDistanceFrom44": -3.694068968958797,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "ABSLAMC",
+    "ticker": "ABSLAMC.NS",
+    "date": "2026-12-02",
+    "Open": 924.0,
+    "High": 934.4000244140625,
+    "Low": 912.2000122070312,
+    "Close": 914.0499877929688,
+    "sma44": 932.1818251176314,
+    "sma100": 995.2570031738281,
+    "sma200": 1003.5080017089844,
+    "sma44_10d": 955.4670521129261,
+    "distanceFrom44": -2.1435531537078334,
+    "buyDistanceFrom44": -2.1435531537078334,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "AJANTPHARM",
+    "ticker": "AJANTPHARM.NS",
+    "date": "2026-12-02",
+    "Open": 3345.10009765625,
+    "High": 3369.300048828125,
+    "Low": 3305.199951171875,
+    "Close": 3320.60009765625,
+    "sma44": 3382.8363702947445,
+    "sma100": 3452.6880004882814,
+    "sma200": 3222.881494140625,
+    "sma44_10d": 3428.6181862571025,
+    "distanceFrom44": -2.2950095903132683,
+    "buyDistanceFrom44": -2.2950095903132683,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "ALKEM",
+    "ticker": "ALKEM.NS",
+    "date": "2026-12-02",
+    "Open": 5160.0,
+    "High": 5207.5,
+    "Low": 5101.5,
+    "Close": 5109.5,
+    "sma44": 5174.079545454545,
+    "sma100": 5329.925,
+    "sma200": 5388.655,
+    "sma44_10d": 5203.818181818182,
+    "distanceFrom44": -1.4027527952929608,
+    "buyDistanceFrom44": -1.4027527952929608,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "ARE&M",
+    "ticker": "ARE&M.NS",
+    "date": "2026-12-02",
+    "Open": 738.2000122070312,
+    "High": 738.2000122070312,
+    "Low": 727.5,
+    "Close": 730.4500122070312,
+    "sma44": 733.2443167946556,
+    "sma100": 818.0910003662109,
+    "sma200": 821.6227526855469,
+    "sma44_10d": 747.8045446222478,
+    "distanceFrom44": -0.7834110218223778,
+    "buyDistanceFrom44": -0.7834110218223778,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "ANANTRAJ",
+    "ticker": "ANANTRAJ.NS",
+    "date": "2026-12-02",
+    "Open": 454.54998779296875,
+    "High": 459.79998779296875,
+    "Low": 451.25,
+    "Close": 452.04998779296875,
+    "sma44": 496.57159146395594,
+    "sma100": 559.4150006103515,
+    "sma200": 534.5710011291504,
+    "sma44_10d": 531.7715925736861,
+    "distanceFrom44": -9.126899774983531,
+    "buyDistanceFrom44": -9.126899774983531,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "APARINDS",
+    "ticker": "APARINDS.NS",
+    "date": "2026-12-02",
+    "Open": 14601.0,
+    "High": 15300.0,
+    "Low": 14480.0,
+    "Close": 15054.0,
+    "sma44": 15694.795454545454,
+    "sma100": 15962.33,
+    "sma200": 14008.3675,
+    "sma44_10d": 16495.454545454544,
+    "distanceFrom44": -7.740116512277517,
+    "buyDistanceFrom44": -7.740116512277517,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "APTUS",
+    "ticker": "APTUS.NS",
+    "date": "2026-12-02",
+    "Open": 183.3000030517578,
+    "High": 185.35000610351562,
+    "Low": 181.07000732421875,
+    "Close": 181.14999389648438,
+    "sma44": 201.32045329700816,
+    "sma100": 236.06019989013672,
+    "sma200": 242.71160041809082,
+    "sma44_10d": 213.7740901600231,
+    "distanceFrom44": -10.058812028857256,
+    "buyDistanceFrom44": -10.058812028857256,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "ASHOKLEY",
+    "ticker": "ASHOKLEY.NS",
+    "date": "2026-12-02",
+    "Open": 148.5,
+    "High": 152.89999389648438,
+    "Low": 147.57000732421875,
+    "Close": 151.5800018310547,
+    "sma44": 154.15727268565786,
+    "sma100": 160.64780014038087,
+    "sma200": 165.66260025024414,
+    "sma44_10d": 154.88840900767934,
+    "distanceFrom44": -4.273081150618951,
+    "buyDistanceFrom44": -4.273081150618951,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "ASTRAL",
+    "ticker": "ASTRAL.NS",
+    "date": "2026-12-02",
+    "Open": 1262.0,
+    "High": 1262.0,
+    "Low": 1246.0999755859375,
+    "Close": 1250.0999755859375,
+    "sma44": 1342.2750022194602,
+    "sma100": 1403.1760046386719,
+    "sma200": 1483.6184997558594,
+    "sma44_10d": 1377.002274946733,
+    "distanceFrom44": -7.165076193365493,
+    "buyDistanceFrom44": -7.165076193365493,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "ATUL",
+    "ticker": "ATUL.NS",
+    "date": "2026-12-02",
+    "Open": 5062.5,
+    "High": 5062.5,
+    "Low": 4990.0,
+    "Close": 5042.0,
+    "sma44": 5504.420454545455,
+    "sma100": 6025.77,
+    "sma200": 6308.8925,
+    "sma44_10d": 5751.636363636364,
+    "distanceFrom44": -9.345587946877409,
+    "buyDistanceFrom44": -9.345587946877409,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "AVANTIFEED",
+    "ticker": "AVANTIFEED.NS",
+    "date": "2026-12-02",
+    "Open": 712.0,
+    "High": 717.4500122070312,
+    "Low": 704.0,
+    "Close": 706.2000122070312,
+    "sma44": 708.0909090909091,
+    "sma100": 799.5479992675781,
+    "sma200": 1013.0084997558594,
+    "sma44_10d": 721.9386374733665,
+    "distanceFrom44": -0.5777378354089091,
+    "buyDistanceFrom44": -0.5777378354089091,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "AZAD",
+    "ticker": "AZAD.NS",
+    "date": "2026-12-02",
+    "Open": 2562.199951171875,
+    "High": 2586.0,
+    "Low": 2520.0,
+    "Close": 2538.39990234375,
+    "sma44": 2608.8658946644177,
+    "sma100": 2609.585,
+    "sma200": 2247.3995025634767,
+    "sma44_10d": 2681.681807084517,
+    "distanceFrom44": -3.406303668048394,
+    "buyDistanceFrom44": -3.406303668048394,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "BAJAJ-AUTO",
+    "ticker": "BAJAJ-AUTO.NS",
+    "date": "2026-12-02",
+    "Open": 10213.0,
+    "High": 10348.0,
+    "Low": 10110.0,
+    "Close": 10309.0,
+    "sma44": 10461.477272727272,
+    "sma100": 10999.475,
+    "sma200": 10416.3275,
+    "sma44_10d": 10648.522727272728,
+    "distanceFrom44": -3.3597288754195542,
+    "buyDistanceFrom44": -3.3597288754195542,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "BAJAJHFL",
+    "ticker": "BAJAJHFL.NS",
+    "date": "2026-12-02",
+    "Open": 80.05999755859375,
+    "High": 80.23999786376953,
+    "Low": 79.5,
+    "Close": 79.95999908447266,
+    "sma44": 81.09522715481845,
+    "sma100": 83.27919982910156,
+    "sma200": 84.41879981994629,
+    "sma44_10d": 81.77568192915483,
+    "distanceFrom44": -1.967103627162925,
+    "buyDistanceFrom44": -1.967103627162925,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "BANDHANBNK",
+    "ticker": "BANDHANBNK.NS",
+    "date": "2026-12-02",
+    "Open": 165.67999267578125,
+    "High": 166.64999389648438,
+    "Low": 163.8800048828125,
+    "Close": 164.88999938964844,
+    "sma44": 165.98227310180664,
+    "sma100": 173.17679977416992,
+    "sma200": 179.16799980163574,
+    "sma44_10d": 168.1040909507058,
+    "distanceFrom44": -1.2665618922477972,
+    "buyDistanceFrom44": -1.2665618922477972,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "BATAINDIA",
+    "ticker": "BATAINDIA.NS",
+    "date": "2026-12-02",
+    "Open": 622.4500122070312,
+    "High": 628.0999755859375,
+    "Low": 616.0999755859375,
+    "Close": 618.9500122070312,
+    "sma44": 629.5613597523082,
+    "sma100": 661.0024993896484,
+    "sma200": 690.3414987182617,
+    "sma44_10d": 631.5874980579723,
+    "distanceFrom44": -2.1382163879414273,
+    "buyDistanceFrom44": -2.1382163879414273,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "BHARATCOAL",
+    "ticker": "BHARATCOAL.NS",
+    "date": "2026-12-02",
+    "Open": 31.360000610351562,
+    "High": 31.360000610351562,
+    "Low": 30.610000610351562,
+    "Close": 30.809999465942383,
+    "sma44": 31.199090870943937,
+    "sma100": 32.89719997406006,
+    "sma200": 34.28200001716614,
+    "sma44_10d": 31.554999915036287,
+    "distanceFrom44": -1.8881648283572305,
+    "buyDistanceFrom44": -1.8881648283572305,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "BPCL",
+    "ticker": "BPCL.NS",
+    "date": "2026-12-02",
+    "Open": 302.0,
+    "High": 302.1499938964844,
+    "Low": 291.0,
+    "Close": 291.1499938964844,
+    "sma44": 299.36931887539953,
+    "sma100": 307.5755001831055,
+    "sma200": 311.2700004577637,
+    "sma44_10d": 299.8409097844904,
+    "distanceFrom44": -2.7956501711128623,
+    "buyDistanceFrom44": -2.7956501711128623,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "BHARTIHEXA",
+    "ticker": "BHARTIHEXA.NS",
+    "date": "2026-12-02",
+    "Open": 1543.0999755859375,
+    "High": 1553.199951171875,
+    "Low": 1529.4000244140625,
+    "Close": 1530.0,
+    "sma44": 1585.7272755015981,
+    "sma100": 1576.8280017089844,
+    "sma200": 1560.4074975585938,
+    "sma44_10d": 1567.9272738370028,
+    "distanceFrom44": -3.5521398892327305,
+    "buyDistanceFrom44": -3.5521398892327305,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": true,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "BSOFT",
+    "ticker": "BSOFT.NS",
+    "date": "2026-12-02",
+    "Open": 299.70001220703125,
+    "High": 300.3500061035156,
+    "Low": 295.04998779296875,
+    "Close": 296.25,
+    "sma44": 304.0159093683416,
+    "sma100": 299.09349853515624,
+    "sma200": 325.10624908447267,
+    "sma44_10d": 299.63863650235265,
+    "distanceFrom44": -2.9491619678725045,
+    "buyDistanceFrom44": -2.9491619678725045,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": true,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "FIRSTCRY",
+    "ticker": "FIRSTCRY.NS",
+    "date": "2026-12-02",
+    "Open": 167.9600067138672,
+    "High": 168.14999389648438,
+    "Low": 165.27000427246094,
+    "Close": 165.39999389648438,
+    "sma44": 169.44795365767047,
+    "sma100": 184.88339950561524,
+    "sma200": 207.37639930725098,
+    "sma44_10d": 170.36318137428978,
+    "distanceFrom44": -2.4656239836629013,
+    "buyDistanceFrom44": -2.4656239836629013,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "BIRET",
+    "ticker": "BIRET.NS",
+    "date": "2026-12-01",
+    "Open": 319.7799987792969,
+    "High": 320.3999938964844,
+    "Low": 315.25,
+    "Close": 316.95001220703125,
+    "sma44": 320.5040914362127,
+    "sma100": 332.14130126953125,
+    "sma200": 332.06680084228515,
+    "sma44_10d": 324.8031831221147,
+    "distanceFrom44": -1.6393211745499348,
+    "buyDistanceFrom44": -1.6393211745499348,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "CCL",
+    "ticker": "CCL.NS",
+    "date": "2026-12-02",
+    "Open": 944.9000244140625,
+    "High": 948.0,
+    "Low": 928.25,
+    "Close": 936.0499877929688,
+    "sma44": 982.7625011097301,
+    "sma100": 1066.5744982910155,
+    "sma200": 1077.9650003051759,
+    "sma44_10d": 1010.6079559326172,
+    "distanceFrom44": -5.546864176052191,
+    "buyDistanceFrom44": -5.546864176052191,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "CESC",
+    "ticker": "CESC.NS",
+    "date": "2026-12-02",
+    "Open": 127.4800033569336,
+    "High": 128.1199951171875,
+    "Low": 124.5,
+    "Close": 125.04000091552734,
+    "sma44": 129.86090850830078,
+    "sma100": 144.76969955444335,
+    "sma200": 156.11114936828614,
+    "sma44_10d": 133.64568120783025,
+    "distanceFrom44": -4.1281926715907025,
+    "buyDistanceFrom44": -4.1281926715907025,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "CGPOWER",
+    "ticker": "CGPOWER.NS",
+    "date": "2026-12-02",
+    "Open": 821.7000122070312,
+    "High": 830.75,
+    "Low": 805.2999877929688,
+    "Close": 817.7000122070312,
+    "sma44": 829.2874977805398,
+    "sma100": 861.8959979248046,
+    "sma200": 833.087248840332,
+    "sma44_10d": 849.138633034446,
+    "distanceFrom44": -2.892544509807504,
+    "buyDistanceFrom44": -2.892544509807504,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "CRISIL",
+    "ticker": "CRISIL.NS",
+    "date": "2026-12-02",
+    "Open": 3949.39990234375,
+    "High": 3952.60009765625,
+    "Low": 3895.0,
+    "Close": 3899.0,
+    "sma44": 4400.045454545455,
+    "sma100": 4448.730998535157,
+    "sma200": 4302.840496826172,
+    "sma44_10d": 4526.25907759233,
+    "distanceFrom44": -11.478187208809832,
+    "buyDistanceFrom44": -11.478187208809832,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "CAPLIPOINT",
+    "ticker": "CAPLIPOINT.NS",
+    "date": "2026-12-02",
+    "Open": 2080.0,
+    "High": 2085.10009765625,
+    "Low": 2022.0,
+    "Close": 2036.300048828125,
+    "sma44": 2341.915926846591,
+    "sma100": 2498.1750170898435,
+    "sma200": 2207.1325061035154,
+    "sma44_10d": 2496.5977505770597,
+    "distanceFrom44": -13.660436020748213,
+    "buyDistanceFrom44": -13.660436020748213,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "CGCL",
+    "ticker": "CGCL.NS",
+    "date": "2026-12-02",
+    "Open": 223.35000610351562,
+    "High": 223.94000244140625,
+    "Low": 215.63999938964844,
+    "Close": 217.47999572753906,
+    "sma44": 240.14568120783025,
+    "sma100": 244.35190032958985,
+    "sma200": 215.85490028381346,
+    "sma44_10d": 247.43113535100764,
+    "distanceFrom44": -10.204506570731853,
+    "buyDistanceFrom44": -10.204506570731853,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "CARBORUNIV",
+    "ticker": "CARBORUNIV.NS",
+    "date": "2026-12-02",
+    "Open": 1058.0,
+    "High": 1075.0999755859375,
+    "Low": 1051.0999755859375,
+    "Close": 1061.9000244140625,
+    "sma44": 1103.8022655140269,
+    "sma100": 1104.5509936523438,
+    "sma200": 1025.597497253418,
+    "sma44_10d": 1135.0022666237571,
+    "distanceFrom44": -4.774613313875253,
+    "buyDistanceFrom44": -4.774613313875253,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "CARTRADE",
+    "ticker": "CARTRADE.NS",
+    "date": "2026-12-02",
+    "Open": 2519.0,
+    "High": 2546.0,
+    "Low": 2470.0,
+    "Close": 2508.300048828125,
+    "sma44": 2740.0840897993608,
+    "sma100": 2826.0029931640624,
+    "sma200": 2398.001495361328,
+    "sma44_10d": 2828.58408425071,
+    "distanceFrom44": -9.85678106758896,
+    "buyDistanceFrom44": -9.85678106758896,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "CASTROLIND",
+    "ticker": "CASTROLIND.NS",
+    "date": "2026-12-02",
+    "Open": 192.3800048828125,
+    "High": 192.3800048828125,
+    "Low": 189.0500030517578,
+    "Close": 189.6999969482422,
+    "sma44": 193.45954478870738,
+    "sma100": 190.33260025024413,
+    "sma200": 187.05450019836425,
+    "sma44_10d": 194.16636310924184,
+    "distanceFrom44": -2.2793094761830335,
+    "buyDistanceFrom44": -2.2793094761830335,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "CHAMBLFERT",
+    "ticker": "CHAMBLFERT.NS",
+    "date": "2026-12-02",
+    "Open": 363.0,
+    "High": 363.54998779296875,
+    "Low": 356.04998779296875,
+    "Close": 357.1000061035156,
+    "sma44": 379.68863677978516,
+    "sma100": 409.98350006103516,
+    "sma200": 431.4610000610352,
+    "sma44_10d": 390.6488640525124,
+    "distanceFrom44": -6.225798377138824,
+    "buyDistanceFrom44": -6.225798377138824,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "CHENNPETRO",
+    "ticker": "CHENNPETRO.NS",
+    "date": "2026-12-02",
+    "Open": 1299.0,
+    "High": 1312.300048828125,
+    "Low": 1270.0999755859375,
+    "Close": 1273.0,
+    "sma44": 1446.3863664106889,
+    "sma100": 1386.762001953125,
+    "sma200": 1210.1130014038085,
+    "sma44_10d": 1458.9136408025568,
+    "distanceFrom44": -12.188056726655871,
+    "buyDistanceFrom44": -12.188056726655871,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "CLEAN",
+    "ticker": "CLEAN.NS",
+    "date": "2026-12-02",
+    "Open": 671.5,
+    "High": 674.9500122070312,
+    "Low": 666.75,
+    "Close": 670.9500122070312,
+    "sma44": 735.6556826504794,
+    "sma100": 770.9910015869141,
+    "sma200": 766.3392501831055,
+    "sma44_10d": 768.3477269952947,
+    "distanceFrom44": -9.366567033400807,
+    "buyDistanceFrom44": -9.366567033400807,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "COALINDIA",
+    "ticker": "COALINDIA.NS",
+    "date": "2026-12-02",
+    "Open": 395.75,
+    "High": 397.0,
+    "Low": 390.1000061035156,
+    "Close": 390.79998779296875,
+    "sma44": 402.9829531582919,
+    "sma100": 410.9509991455078,
+    "sma200": 429.8962495422363,
+    "sma44_10d": 410.2863623879173,
+    "distanceFrom44": -3.1968962840261406,
+    "buyDistanceFrom44": -3.1968962840261406,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "COCHINSHIP",
+    "ticker": "COCHINSHIP.NS",
+    "date": "2026-12-02",
+    "Open": 1147.0,
+    "High": 1149.4000244140625,
+    "Low": 1126.9000244140625,
+    "Close": 1134.5999755859375,
+    "sma44": 1195.5295493386009,
+    "sma100": 1334.9610009765624,
+    "sma200": 1412.9729986572265,
+    "sma44_10d": 1250.597733931108,
+    "distanceFrom44": -5.740512642494366,
+    "buyDistanceFrom44": -5.740512642494366,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "CONCORDBIO",
+    "ticker": "CONCORDBIO.NS",
+    "date": "2026-12-02",
+    "Open": 559.2999877929688,
+    "High": 586.9000244140625,
+    "Low": 553.4000244140625,
+    "Close": 571.5999755859375,
+    "sma44": 625.1556826504794,
+    "sma100": 675.0965002441407,
+    "sma200": 629.3082495117187,
+    "sma44_10d": 670.1125002774326,
+    "distanceFrom44": -11.478046225572758,
+    "buyDistanceFrom44": -11.478046225572758,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "CONCOR",
+    "ticker": "CONCOR.NS",
+    "date": "2026-12-02",
+    "Open": 425.0,
+    "High": 425.1499938964844,
+    "Low": 414.6000061035156,
+    "Close": 417.29998779296875,
+    "sma44": 435.03409090909093,
+    "sma100": 472.1244989013672,
+    "sma200": 477.51124923706055,
+    "sma44_10d": 447.69431721080434,
+    "distanceFrom44": -4.697122646842278,
+    "buyDistanceFrom44": -4.697122646842278,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "CREDITACC",
+    "ticker": "CREDITACC.NS",
+    "date": "2026-12-02",
+    "Open": 987.0499877929688,
+    "High": 990.75,
+    "Low": 969.0499877929688,
+    "Close": 974.9000244140625,
+    "sma44": 1122.961363358931,
+    "sma100": 1322.501996459961,
+    "sma200": 1309.6995022583008,
+    "sma44_10d": 1207.9931807084517,
+    "distanceFrom44": -13.705847822367845,
+    "buyDistanceFrom44": -13.705847822367845,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "CUMMINSIND",
+    "ticker": "CUMMINSIND.NS",
+    "date": "2026-12-02",
+    "Open": 4279.7001953125,
+    "High": 4341.7001953125,
+    "Low": 4224.7001953125,
+    "Close": 4253.0,
+    "sma44": 4462.2841020063925,
+    "sma100": 4927.805004882813,
+    "sma200": 5035.1119921875,
+    "sma44_10d": 4654.727289373224,
+    "distanceFrom44": -5.324266704288661,
+    "buyDistanceFrom44": -5.324266704288661,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "DALBHARAT",
+    "ticker": "DALBHARAT.NS",
+    "date": "2026-12-02",
+    "Open": 1481.5,
+    "High": 1492.0999755859375,
+    "Low": 1464.300048828125,
+    "Close": 1467.0,
+    "sma44": 1554.781815962358,
+    "sma100": 1693.4189953613281,
+    "sma200": 1779.6744946289064,
+    "sma44_10d": 1599.9409068714488,
+    "distanceFrom44": -5.819579712425938,
+    "buyDistanceFrom44": -5.819579712425938,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "EIDPARRY",
+    "ticker": "EIDPARRY.NS",
+    "date": "2026-12-02",
+    "Open": 663.0,
+    "High": 665.4500122070312,
+    "Low": 657.5499877929688,
+    "Close": 661.0,
+    "sma44": 661.127274946733,
+    "sma100": 720.5325012207031,
+    "sma200": 763.5482513427735,
+    "sma44_10d": 671.7534110329368,
+    "distanceFrom44": -0.5410890291967507,
+    "buyDistanceFrom44": -0.5410890291967507,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "EMBASSY",
+    "ticker": "EMBASSY.NS",
+    "date": "2026-11-30",
+    "Open": 426.2900085449219,
+    "High": 426.3999938964844,
+    "Low": 417.0,
+    "Close": 420.1199951171875,
+    "sma44": 424.55590612238103,
+    "sma100": 433.68149993896486,
+    "sma200": 432.3629995727539,
+    "sma44_10d": 428.81204362349075,
+    "distanceFrom44": -1.7797199411007547,
+    "buyDistanceFrom44": -1.7797199411007547,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "EMMVEE",
+    "ticker": "EMMVEE.NS",
+    "date": "2026-12-02",
+    "Open": 272.0,
+    "High": 274.70001220703125,
+    "Low": 264.3500061035156,
+    "Close": 267.04998779296875,
+    "sma44": 272.0993170304732,
+    "sma100": 303.2487004089355,
+    "sma200": 282.6293003082275,
+    "sma44_10d": 286.99658931385386,
+    "distanceFrom44": -2.8479714728904204,
+    "buyDistanceFrom44": -2.8479714728904204,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "FINCABLES",
+    "ticker": "FINCABLES.NS",
+    "date": "2026-12-02",
+    "Open": 1218.0,
+    "High": 1229.0,
+    "Low": 1196.0999755859375,
+    "Close": 1217.800048828125,
+    "sma44": 1265.345458984375,
+    "sma100": 1226.3275012207032,
+    "sma200": 1096.7672509765625,
+    "sma44_10d": 1317.7613664106889,
+    "distanceFrom44": -5.472456782989299,
+    "buyDistanceFrom44": -5.472456782989299,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "FSL",
+    "ticker": "FSL.NS",
+    "date": "2026-12-02",
+    "Open": 277.0,
+    "High": 277.3999938964844,
+    "Low": 272.1000061035156,
+    "Close": 273.25,
+    "sma44": 281.10113698785955,
+    "sma100": 275.8675003051758,
+    "sma200": 257.0865003204346,
+    "sma44_10d": 278.0261379588734,
+    "distanceFrom44": -3.202096932369458,
+    "buyDistanceFrom44": -3.202096932369458,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": true,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "FIVESTAR",
+    "ticker": "FIVESTAR.NS",
+    "date": "2026-12-02",
+    "Open": 384.0,
+    "High": 385.5,
+    "Low": 373.6499938964844,
+    "Close": 374.1499938964844,
+    "sma44": 451.91817959872157,
+    "sma100": 500.84299926757814,
+    "sma200": 472.39524978637695,
+    "sma44_10d": 480.0840897993608,
+    "distanceFrom44": -17.319105368085662,
+    "buyDistanceFrom44": -17.319105368085662,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "GALLANTT",
+    "ticker": "GALLANTT.NS",
+    "date": "2026-12-02",
+    "Open": 544.2000122070312,
+    "High": 550.0,
+    "Low": 540.6500244140625,
+    "Close": 542.4500122070312,
+    "sma44": 545.4386326182972,
+    "sma100": 569.3829989624023,
+    "sma200": 618.9107490539551,
+    "sma44_10d": 546.3272725885564,
+    "distanceFrom44": -0.8779371166372507,
+    "buyDistanceFrom44": -0.8779371166372507,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "GPIL",
+    "ticker": "GPIL.NS",
+    "date": "2026-12-02",
+    "Open": 208.1999969482422,
+    "High": 209.00999450683594,
+    "Low": 206.0800018310547,
+    "Close": 206.8300018310547,
+    "sma44": 209.60022735595703,
+    "sma100": 228.3495002746582,
+    "sma200": 252.09519958496094,
+    "sma44_10d": 214.19045465642756,
+    "distanceFrom44": -1.6794950889647997,
+    "buyDistanceFrom44": -1.6794950889647997,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "GODFRYPHLP",
+    "ticker": "GODFRYPHLP.NS",
+    "date": "2026-12-02",
+    "Open": 1880.0,
+    "High": 1881.300048828125,
+    "Low": 1775.0,
+    "Close": 1791.4000244140625,
+    "sma44": 1799.1045476740057,
+    "sma100": 1966.727003173828,
+    "sma200": 2069.037503051758,
+    "sma44_10d": 1838.2363641912286,
+    "distanceFrom44": -1.3398080564672954,
+    "buyDistanceFrom44": -1.3398080564672954,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "GMDCLTD",
+    "ticker": "GMDCLTD.NS",
+    "date": "2026-12-02",
+    "Open": 460.0,
+    "High": 468.5,
+    "Low": 458.0,
+    "Close": 459.20001220703125,
+    "sma44": 464.77500083229756,
+    "sma100": 523.9920007324218,
+    "sma200": 570.4142483520508,
+    "sma44_10d": 486.07045607133347,
+    "distanceFrom44": -1.4576947598655687,
+    "buyDistanceFrom44": -1.4576947598655687,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "HBLENGINE",
+    "ticker": "HBLENGINE.NS",
+    "date": "2026-12-02",
+    "Open": 747.0499877929688,
+    "High": 754.5499877929688,
+    "Low": 739.2999877929688,
+    "Close": 740.0499877929688,
+    "sma44": 779.0409074263139,
+    "sma100": 743.7484991455078,
+    "sma200": 748.7112503051758,
+    "sma44_10d": 777.3261358087713,
+    "distanceFrom44": -5.101262238543491,
+    "buyDistanceFrom44": -5.101262238543491,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": true,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "HDBFS",
+    "ticker": "HDBFS.NS",
+    "date": "2026-12-02",
+    "Open": 538.5,
+    "High": 539.0,
+    "Low": 519.9500122070312,
+    "Close": 523.0499877929688,
+    "sma44": 553.8761346990412,
+    "sma100": 630.9915002441406,
+    "sma200": 652.5945007324219,
+    "sma44_10d": 581.2920448996804,
+    "distanceFrom44": -6.125218323487502,
+    "buyDistanceFrom44": -6.125218323487502,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "HFCL",
+    "ticker": "HFCL.NS",
+    "date": "2026-12-02",
+    "Open": 180.0,
+    "High": 180.8000030517578,
+    "Low": 175.1999969482422,
+    "Close": 178.25,
+    "sma44": 223.41591054742986,
+    "sma100": 221.21960021972657,
+    "sma200": 172.45280014038087,
+    "sma44_10d": 231.7370466752486,
+    "distanceFrom44": -21.58123541024699,
+    "buyDistanceFrom44": -21.58123541024699,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "HEXT",
+    "ticker": "HEXT.NS",
+    "date": "2026-12-02",
+    "Open": 485.0,
+    "High": 486.0,
+    "Low": 474.04998779296875,
+    "Close": 480.6000061035156,
+    "sma44": 518.5590882734818,
+    "sma100": 534.4649984741211,
+    "sma200": 512.0602493286133,
+    "sma44_10d": 523.7579526034268,
+    "distanceFrom44": -8.583226383844522,
+    "buyDistanceFrom44": -8.583226383844522,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "HSCL",
+    "ticker": "HSCL.NS",
+    "date": "2026-12-02",
+    "Open": 545.5999755859375,
+    "High": 548.5999755859375,
+    "Low": 538.5999755859375,
+    "Close": 543.9500122070312,
+    "sma44": 587.9068201238459,
+    "sma100": 656.3080029296875,
+    "sma200": 602.609002532959,
+    "sma44_10d": 613.4488650235263,
+    "distanceFrom44": -8.386846835272577,
+    "buyDistanceFrom44": -8.386846835272577,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "HINDALCO",
+    "ticker": "HINDALCO.NS",
+    "date": "2026-12-02",
+    "Open": 907.5,
+    "High": 929.0,
+    "Low": 907.5,
+    "Close": 914.8499755859375,
+    "sma44": 915.8045432350852,
+    "sma100": 962.9380010986329,
+    "sma200": 978.4142523193359,
+    "sma44_10d": 931.1704531582919,
+    "distanceFrom44": -0.9068030177868946,
+    "buyDistanceFrom44": -0.9068030177868946,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "HINDCOPPER",
+    "ticker": "HINDCOPPER.NS",
+    "date": "2026-12-02",
+    "Open": 415.0,
+    "High": 415.1499938964844,
+    "Low": 404.29998779296875,
+    "Close": 405.25,
+    "sma44": 434.9340903542259,
+    "sma100": 479.6759994506836,
+    "sma200": 507.57224990844725,
+    "sma44_10d": 454.125,
+    "distanceFrom44": -7.043389617104423,
+    "buyDistanceFrom44": -7.043389617104423,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "HOMEFIRST",
+    "ticker": "HOMEFIRST.NS",
+    "date": "2026-12-02",
+    "Open": 977.0,
+    "High": 983.9500122070312,
+    "Low": 969.0,
+    "Close": 970.0,
+    "sma44": 1065.8113597523081,
+    "sma100": 1141.0049987792968,
+    "sma200": 1121.1220001220704,
+    "sma44_10d": 1104.736366965554,
+    "distanceFrom44": -9.083348461852282,
+    "buyDistanceFrom44": -9.083348461852282,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "HONAUT",
+    "ticker": "HONAUT.NS",
+    "date": "2026-12-02",
+    "Open": 29690.0,
+    "High": 29870.0,
+    "Low": 29400.0,
+    "Close": 29495.0,
+    "sma44": 31214.886363636364,
+    "sma100": 34335.55,
+    "sma200": 33280.925,
+    "sma44_10d": 32237.272727272728,
+    "distanceFrom44": -5.8141693757713275,
+    "buyDistanceFrom44": -5.8141693757713275,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "HUDCO",
+    "ticker": "HUDCO.NS",
+    "date": "2026-12-02",
+    "Open": 155.5,
+    "High": 155.72000122070312,
+    "Low": 150.85000610351562,
+    "Close": 151.0,
+    "sma44": 158.09409124200994,
+    "sma100": 175.53520065307617,
+    "sma200": 186.56924995422364,
+    "sma44_10d": 161.5179547396573,
+    "distanceFrom44": -4.582135285122768,
+    "buyDistanceFrom44": -4.582135285122768,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "HYUNDAI",
+    "ticker": "HYUNDAI.NS",
+    "date": "2026-12-02",
+    "Open": 1985.0,
+    "High": 2016.0,
+    "Low": 1956.0999755859375,
+    "Close": 1960.4000244140625,
+    "sma44": 2016.5272716175425,
+    "sma100": 2080.053000488281,
+    "sma200": 2011.3729962158204,
+    "sma44_10d": 2028.3022766113281,
+    "distanceFrom44": -2.996601974201607,
+    "buyDistanceFrom44": -2.996601974201607,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "ICICIAMC",
+    "ticker": "ICICIAMC.NS",
+    "date": "2026-12-02",
+    "Open": 2965.5,
+    "High": 2968.300048828125,
+    "Low": 2925.699951171875,
+    "Close": 2934.699951171875,
+    "sma44": 2944.9772616299715,
+    "sma100": 3041.3629956054688,
+    "sma200": 3106.5144958496094,
+    "sma44_10d": 2982.9113492098722,
+    "distanceFrom44": -0.6545826587274539,
+    "buyDistanceFrom44": -0.6545826587274539,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "IDBI",
+    "ticker": "IDBI.NS",
+    "date": "2026-12-02",
+    "Open": 76.3499984741211,
+    "High": 76.5,
+    "Low": 75.66000366210938,
+    "Close": 75.95999908447266,
+    "sma44": 80.69409110329367,
+    "sma100": 83.16699989318847,
+    "sma200": 83.25049991607666,
+    "sma44_10d": 81.8538634560325,
+    "distanceFrom44": -6.238483354054192,
+    "buyDistanceFrom44": -6.238483354054192,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "IFCI",
+    "ticker": "IFCI.NS",
+    "date": "2026-12-02",
+    "Open": 57.20000076293945,
+    "High": 57.290000915527344,
+    "Low": 55.650001525878906,
+    "Close": 56.0,
+    "sma44": 62.37022686004639,
+    "sma100": 71.8337999343872,
+    "sma200": 67.99414999008178,
+    "sma44_10d": 66.51522679762407,
+    "distanceFrom44": -10.774732869333803,
+    "buyDistanceFrom44": -10.774732869333803,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "IIFL",
+    "ticker": "IIFL.NS",
+    "date": "2026-12-02",
+    "Open": 565.0,
+    "High": 571.4500122070312,
+    "Low": 554.0,
+    "Close": 554.0,
+    "sma44": 595.267051003196,
+    "sma100": 603.1800024414063,
+    "sma200": 542.8437515258789,
+    "sma44_10d": 595.6920485063033,
+    "distanceFrom44": -6.932527330993565,
+    "buyDistanceFrom44": -6.932527330993565,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "IRB",
+    "ticker": "IRB.NS",
+    "date": "2026-12-02",
+    "Open": 17.299999237060547,
+    "High": 17.309999465942383,
+    "Low": 16.959999084472656,
+    "Close": 16.989999771118164,
+    "sma44": 17.27840915593234,
+    "sma100": 18.46670002937317,
+    "sma200": 19.81597497463226,
+    "sma44_10d": 17.52772740884261,
+    "distanceFrom44": -1.8428205316017854,
+    "buyDistanceFrom44": -1.8428205316017854,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "INDIACEM",
+    "ticker": "INDIACEM.NS",
+    "date": "2026-12-02",
+    "Open": 315.04998779296875,
+    "High": 316.70001220703125,
+    "Low": 310.25,
+    "Close": 315.04998779296875,
+    "sma44": 315.37613400545985,
+    "sma100": 347.93199829101565,
+    "sma200": 370.42224990844727,
+    "sma44_10d": 320.44772546941584,
+    "distanceFrom44": -1.6254032733406198,
+    "buyDistanceFrom44": -1.6254032733406198,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "INDIAMART",
+    "ticker": "INDIAMART.NS",
+    "date": "2026-12-02",
+    "Open": 1564.5,
+    "High": 1574.199951171875,
+    "Low": 1541.0999755859375,
+    "Close": 1553.4000244140625,
+    "sma44": 1578.3295454545455,
+    "sma100": 1685.5490014648437,
+    "sma200": 1877.6194976806642,
+    "sma44_10d": 1604.2136396928267,
+    "distanceFrom44": -2.358795726521501,
+    "buyDistanceFrom44": -2.358795726521501,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "IRCTC",
+    "ticker": "IRCTC.NS",
+    "date": "2026-12-02",
+    "Open": 458.0,
+    "High": 458.95001220703125,
+    "Low": 447.1000061035156,
+    "Close": 447.54998779296875,
+    "sma44": 453.83181832053447,
+    "sma100": 473.35699951171875,
+    "sma200": 508.74174865722654,
+    "sma44_10d": 456.6715913252397,
+    "distanceFrom44": -1.4833275114845001,
+    "buyDistanceFrom44": -1.4833275114845001,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "INDUSTOWER",
+    "ticker": "INDUSTOWER.NS",
+    "date": "2026-12-02",
+    "Open": 385.95001220703125,
+    "High": 385.95001220703125,
+    "Low": 375.6499938964844,
+    "Close": 378.6499938964844,
+    "sma44": 382.32954545454544,
+    "sma100": 383.68849975585937,
+    "sma200": 405.1624996948242,
+    "sma44_10d": 381.63977258855647,
+    "distanceFrom44": -1.7470665391867257,
+    "buyDistanceFrom44": -1.7470665391867257,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": true,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "NAUKRI",
+    "ticker": "NAUKRI.NS",
+    "date": "2026-12-02",
+    "Open": 1224.0,
+    "High": 1224.0,
+    "Low": 1168.0,
+    "Close": 1177.5999755859375,
+    "sma44": 1203.7272699529474,
+    "sma100": 1242.7535021972656,
+    "sma200": 1125.9970010375976,
+    "sma44_10d": 1220.1204556551847,
+    "distanceFrom44": -2.9680535487364934,
+    "buyDistanceFrom44": -2.9680535487364934,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "INOXWIND",
+    "ticker": "INOXWIND.NS",
+    "date": "2026-12-02",
+    "Open": 53.790000915527344,
+    "High": 54.0,
+    "Low": 52.90999984741211,
+    "Close": 53.34000015258789,
+    "sma44": 62.15613633936102,
+    "sma100": 69.88229984283447,
+    "sma200": 80.74229978561401,
+    "sma44_10d": 66.95386349071156,
+    "distanceFrom44": -14.875661578233746,
+    "buyDistanceFrom44": -14.875661578233746,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "INTELLECT",
+    "ticker": "INTELLECT.NS",
+    "date": "2026-12-02",
+    "Open": 572.4000244140625,
+    "High": 572.4000244140625,
+    "Low": 558.25,
+    "Close": 560.2999877929688,
+    "sma44": 577.2579553777522,
+    "sma100": 649.4835009765625,
+    "sma200": 679.1110006713867,
+    "sma44_10d": 599.4056798761541,
+    "distanceFrom44": -3.2928009394541102,
+    "buyDistanceFrom44": -3.2928009394541102,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "IKS",
+    "ticker": "IKS.NS",
+    "date": "2026-12-02",
+    "Open": 1600.9000244140625,
+    "High": 1649.300048828125,
+    "Low": 1586.800048828125,
+    "Close": 1635.5,
+    "sma44": 1684.3750055486505,
+    "sma100": 1753.6280053710936,
+    "sma200": 1658.8585046386718,
+    "sma44_10d": 1728.3522782759233,
+    "distanceFrom44": -5.792947318684682,
+    "buyDistanceFrom44": -5.792947318684682,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "IPCALAB",
+    "ticker": "IPCALAB.NS",
+    "date": "2026-12-02",
+    "Open": 1734.0,
+    "High": 1819.0,
+    "Low": 1730.5999755859375,
+    "Close": 1801.0,
+    "sma44": 1901.0977311567826,
+    "sma100": 1881.8190002441406,
+    "sma200": 1715.081500854492,
+    "sma44_10d": 1937.0772732821379,
+    "distanceFrom44": -8.96838456942981,
+    "buyDistanceFrom44": -8.96838456942981,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": true,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "JBMA",
+    "ticker": "JBMA.NS",
+    "date": "2026-12-02",
+    "Open": 470.0,
+    "High": 476.79998779296875,
+    "Low": 467.5,
+    "Close": 467.8999938964844,
+    "sma44": 506.4568176269531,
+    "sma100": 581.18099609375,
+    "sma200": 598.4494984436035,
+    "sma44_10d": 534.0829530195756,
+    "distanceFrom44": -7.692031437050972,
+    "buyDistanceFrom44": -7.692031437050972,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "JMFINANCIL",
+    "ticker": "JMFINANCIL.NS",
+    "date": "2026-12-02",
+    "Open": 110.5,
+    "High": 110.77999877929688,
+    "Low": 109.0,
+    "Close": 109.4000015258789,
+    "sma44": 115.09386340054598,
+    "sma100": 121.39909996032715,
+    "sma200": 125.33185012817383,
+    "sma44_10d": 118.29545454545455,
+    "distanceFrom44": -5.294690108140965,
+    "buyDistanceFrom44": -5.294690108140965,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "JAINREC",
+    "ticker": "JAINREC.NS",
+    "date": "2026-12-02",
+    "Open": 280.1000061035156,
+    "High": 283.5,
+    "Low": 279.29998779296875,
+    "Close": 279.70001220703125,
+    "sma44": 284.74204670299184,
+    "sma100": 297.6300009155273,
+    "sma200": 354.3842509460449,
+    "sma44_10d": 284.7204555164684,
+    "distanceFrom44": -1.9112242020580816,
+    "buyDistanceFrom44": -1.9112242020580816,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": true,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "JPPOWER",
+    "ticker": "JPPOWER.NS",
+    "date": "2026-12-02",
+    "Open": 13.199999809265137,
+    "High": 13.220000267028809,
+    "Low": 13.039999961853027,
+    "Close": 13.069999694824219,
+    "sma44": 14.015000018206509,
+    "sma100": 15.65090006828308,
+    "sma200": 16.386200037002563,
+    "sma44_10d": 14.605000019073486,
+    "distanceFrom44": -6.956832358807596,
+    "buyDistanceFrom44": -6.956832358807596,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "JINDALSAW",
+    "ticker": "JINDALSAW.NS",
+    "date": "2026-12-02",
+    "Open": 239.0,
+    "High": 242.5500030517578,
+    "Low": 238.61000061035156,
+    "Close": 239.80999755859375,
+    "sma44": 258.88295607133347,
+    "sma100": 270.7965008544922,
+    "sma200": 244.94650032043458,
+    "sma44_10d": 269.6497754183683,
+    "distanceFrom44": -7.830934785600885,
+    "buyDistanceFrom44": -7.830934785600885,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "JSL",
+    "ticker": "JSL.NS",
+    "date": "2026-12-02",
+    "Open": 728.5499877929688,
+    "High": 733.7000122070312,
+    "Low": 710.5999755859375,
+    "Close": 711.4500122070312,
+    "sma44": 715.4988639137962,
+    "sma100": 723.7740014648438,
+    "sma200": 730.3835025024414,
+    "sma44_10d": 719.9772741144353,
+    "distanceFrom44": -0.6846814963564873,
+    "buyDistanceFrom44": -0.6846814963564873,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "JUBLFOOD",
+    "ticker": "JUBLFOOD.NS",
+    "date": "2026-12-02",
+    "Open": 430.45001220703125,
+    "High": 431.04998779296875,
+    "Low": 418.6000061035156,
+    "Close": 420.8500061035156,
+    "sma44": 431.7659093683416,
+    "sma100": 452.4259997558594,
+    "sma200": 458.03775039672854,
+    "sma44_10d": 444.4840906316584,
+    "distanceFrom44": -3.049315144886555,
+    "buyDistanceFrom44": -3.049315144886555,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "JUBLINGREA",
+    "ticker": "JUBLINGREA.NS",
+    "date": "2026-12-02",
+    "Open": 597.0,
+    "High": 597.0,
+    "Low": 582.2000122070312,
+    "Close": 584.0,
+    "sma44": 602.3000016645951,
+    "sma100": 660.3264984130859,
+    "sma200": 651.9387484741211,
+    "sma44_10d": 617.0613653009588,
+    "distanceFrom44": -3.337205612155558,
+    "buyDistanceFrom44": -3.337205612155558,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "KEI",
+    "ticker": "KEI.NS",
+    "date": "2026-12-02",
+    "Open": 3755.39990234375,
+    "High": 3847.0,
+    "Low": 3740.60009765625,
+    "Close": 3780.300048828125,
+    "sma44": 4110.036376953125,
+    "sma100": 4685.747001953125,
+    "sma200": 4786.459509277343,
+    "sma44_10d": 4302.304554332386,
+    "distanceFrom44": -8.988637700835811,
+    "buyDistanceFrom44": -8.988637700835811,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "KPITTECH",
+    "ticker": "KPITTECH.NS",
+    "date": "2026-12-02",
+    "Open": 526.7000122070312,
+    "High": 526.7000122070312,
+    "Low": 515.25,
+    "Close": 515.7000122070312,
+    "sma44": 523.2397745305842,
+    "sma100": 554.4890017700195,
+    "sma200": 644.690001373291,
+    "sma44_10d": 527.1193188753995,
+    "distanceFrom44": -1.5269814948131732,
+    "buyDistanceFrom44": -1.5269814948131732,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "KSB",
+    "ticker": "KSB.NS",
+    "date": "2026-12-02",
+    "Open": 643.0,
+    "High": 646.4500122070312,
+    "Low": 638.2999877929688,
+    "Close": 643.5,
+    "sma44": 703.6647727272727,
+    "sma100": 775.3049981689453,
+    "sma200": 807.4139974975586,
+    "sma44_10d": 738.469315962358,
+    "distanceFrom44": -9.289193870109813,
+    "buyDistanceFrom44": -9.289193870109813,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "KPIL",
+    "ticker": "KPIL.NS",
+    "date": "2026-12-02",
+    "Open": 1338.0,
+    "High": 1345.0999755859375,
+    "Low": 1324.800048828125,
+    "Close": 1327.199951171875,
+    "sma44": 1353.6659046519887,
+    "sma100": 1357.4869958496095,
+    "sma200": 1288.8424975585938,
+    "sma44_10d": 1374.5272688432174,
+    "distanceFrom44": -2.1324209854635345,
+    "buyDistanceFrom44": -2.1324209854635345,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "KARURVYSYA",
+    "ticker": "KARURVYSYA.NS",
+    "date": "2026-12-02",
+    "Open": 352.8999938964844,
+    "High": 357.3999938964844,
+    "Low": 351.0,
+    "Close": 353.75,
+    "sma44": 354.75113539262253,
+    "sma100": 342.460998840332,
+    "sma200": 318.9642492675781,
+    "sma44_10d": 344.9647716175426,
+    "distanceFrom44": -1.0573991224780532,
+    "buyDistanceFrom44": -1.0573991224780532,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": true,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": true,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "KAYNES",
+    "ticker": "KAYNES.NS",
+    "date": "2026-12-02",
+    "Open": 2729.89990234375,
+    "High": 2738.800048828125,
+    "Low": 2672.39990234375,
+    "Close": 2691.300048828125,
+    "sma44": 3172.1977317116475,
+    "sma100": 3407.3340087890624,
+    "sma200": 3525.2020068359375,
+    "sma44_10d": 3337.502274946733,
+    "distanceFrom44": -15.755569848989758,
+    "buyDistanceFrom44": -15.755569848989758,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "KEC",
+    "ticker": "KEC.NS",
+    "date": "2026-12-02",
+    "Open": 295.0,
+    "High": 295.6000061035156,
+    "Low": 290.3500061035156,
+    "Close": 291.75,
+    "sma44": 336.1045448996804,
+    "sma100": 396.2044995117187,
+    "sma200": 470.92150009155273,
+    "sma44_10d": 359.3306801535866,
+    "distanceFrom44": -13.61318657854551,
+    "buyDistanceFrom44": -13.61318657854551,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "KIRLOSBROS",
+    "ticker": "KIRLOSBROS.NS",
+    "date": "2026-12-02",
+    "Open": 1570.9000244140625,
+    "High": 1571.800048828125,
+    "Low": 1555.0,
+    "Close": 1562.800048828125,
+    "sma44": 1659.3909163041549,
+    "sma100": 1779.9440026855468,
+    "sma200": 1723.2280029296876,
+    "sma44_10d": 1705.5386491255326,
+    "distanceFrom44": -6.290917666143281,
+    "buyDistanceFrom44": -6.290917666143281,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "KIRLOSENG",
+    "ticker": "KIRLOSENG.NS",
+    "date": "2026-12-02",
+    "Open": 1705.0,
+    "High": 1776.0,
+    "Low": 1705.0,
+    "Close": 1774.800048828125,
+    "sma44": 1901.0977283824575,
+    "sma100": 2061.483994140625,
+    "sma200": 1865.7270001220704,
+    "sma44_10d": 1997.6522771661932,
+    "distanceFrom44": -10.314973578412856,
+    "buyDistanceFrom44": -10.314973578412856,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "LTFOODS",
+    "ticker": "LTFOODS.NS",
+    "date": "2026-12-02",
+    "Open": 407.6499938964844,
+    "High": 409.6499938964844,
+    "Low": 405.1499938964844,
+    "Close": 406.75,
+    "sma44": 410.1295443448153,
+    "sma100": 413.5714987182617,
+    "sma200": 406.2832489013672,
+    "sma44_10d": 411.35113525390625,
+    "distanceFrom44": -1.2141408774356433,
+    "buyDistanceFrom44": -1.2141408774356433,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "LLOYDSME",
+    "ticker": "LLOYDSME.NS",
+    "date": "2026-12-02",
+    "Open": 1505.9000244140625,
+    "High": 1538.0,
+    "Low": 1487.9000244140625,
+    "Close": 1521.0999755859375,
+    "sma44": 1765.795460094105,
+    "sma100": 1834.9300024414063,
+    "sma200": 1685.426502685547,
+    "sma44_10d": 1813.3409146395597,
+    "distanceFrom44": -15.737691140356237,
+    "buyDistanceFrom44": -15.737691140356237,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "MMTC",
+    "ticker": "MMTC.NS",
+    "date": "2026-12-02",
+    "Open": 52.5,
+    "High": 52.61000061035156,
+    "Low": 51.75,
+    "Close": 51.880001068115234,
+    "sma44": 53.64068196036599,
+    "sma100": 58.752200012207034,
+    "sma200": 61.13214994430542,
+    "sma44_10d": 55.56272732127797,
+    "distanceFrom44": -3.5247164861978764,
+    "buyDistanceFrom44": -3.5247164861978764,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "M&MFIN",
+    "ticker": "M&MFIN.NS",
+    "date": "2026-12-02",
+    "Open": 287.20001220703125,
+    "High": 288.54998779296875,
+    "Low": 283.25,
+    "Close": 285.0,
+    "sma44": 295.18181887539953,
+    "sma100": 336.0315008544922,
+    "sma200": 328.8457502746582,
+    "sma44_10d": 309.4045458706942,
+    "distanceFrom44": -4.042193018817364,
+    "buyDistanceFrom44": -4.042193018817364,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "MANAPPURAM",
+    "ticker": "MANAPPURAM.NS",
+    "date": "2026-12-02",
+    "Open": 263.0,
+    "High": 264.8999938964844,
+    "Low": 260.20001220703125,
+    "Close": 260.45001220703125,
+    "sma44": 301.11022879860616,
+    "sma100": 324.8630014038086,
+    "sma200": 310.0485007476807,
+    "sma44_10d": 312.31250069358134,
+    "distanceFrom44": -13.586458605143303,
+    "buyDistanceFrom44": -13.586458605143303,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "MRPL",
+    "ticker": "MRPL.NS",
+    "date": "2026-12-02",
+    "Open": 165.1999969482422,
+    "High": 166.0,
+    "Low": 161.88999938964844,
+    "Close": 162.64999389648438,
+    "sma44": 173.6443169333718,
+    "sma100": 171.6854998779297,
+    "sma200": 171.58655036926268,
+    "sma44_10d": 173.02545443448153,
+    "distanceFrom44": -6.769192192010276,
+    "buyDistanceFrom44": -6.769192192010276,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": true,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "MAZDOCK",
+    "ticker": "MAZDOCK.NS",
+    "date": "2026-12-02",
+    "Open": 1945.5,
+    "High": 1949.4000244140625,
+    "Low": 1892.300048828125,
+    "Close": 1916.0,
+    "sma44": 1924.8159068714488,
+    "sma100": 2197.8480004882813,
+    "sma200": 2322.982501220703,
+    "sma44_10d": 2009.8022710626776,
+    "distanceFrom44": -1.689297034965509,
+    "buyDistanceFrom44": -1.689297034965509,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "MPHASIS",
+    "ticker": "MPHASIS.NS",
+    "date": "2026-12-02",
+    "Open": 2456.699951171875,
+    "High": 2467.699951171875,
+    "Low": 2390.699951171875,
+    "Close": 2395.5,
+    "sma44": 2426.6408968838778,
+    "sma100": 2403.1889892578124,
+    "sma200": 2337.6325006103516,
+    "sma44_10d": 2393.9136241566052,
+    "distanceFrom44": -1.481098656095159,
+    "buyDistanceFrom44": -1.481098656095159,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": true,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "MUTHOOTFIN",
+    "ticker": "MUTHOOTFIN.NS",
+    "date": "2026-12-02",
+    "Open": 2494.0,
+    "High": 2524.60009765625,
+    "Low": 2481.10009765625,
+    "Close": 2492.300048828125,
+    "sma44": 2621.4863780628552,
+    "sma100": 2803.6630004882813,
+    "sma200": 3070.6574914550783,
+    "sma44_10d": 2678.0181940252132,
+    "distanceFrom44": -5.355216856413481,
+    "buyDistanceFrom44": -5.355216856413481,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "NBCC",
+    "ticker": "NBCC.NS",
+    "date": "2026-12-02",
+    "Open": 76.0,
+    "High": 76.0999984741211,
+    "Low": 74.30999755859375,
+    "Close": 74.37000274658203,
+    "sma44": 75.90227283130993,
+    "sma100": 83.966900100708,
+    "sma200": 89.56295001983642,
+    "sma44_10d": 77.1661364815452,
+    "distanceFrom44": -2.0977965656640563,
+    "buyDistanceFrom44": -2.0977965656640563,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "NLCINDIA",
+    "ticker": "NLCINDIA.NS",
+    "date": "2026-12-02",
+    "Open": 234.14999389648438,
+    "High": 235.58999633789062,
+    "Low": 230.5,
+    "Close": 231.2100067138672,
+    "sma44": 240.94000070745295,
+    "sma100": 264.19759811401366,
+    "sma200": 280.80754959106446,
+    "sma44_10d": 248.4811359752308,
+    "distanceFrom44": -4.3330292507673285,
+    "buyDistanceFrom44": -4.3330292507673285,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "NMDC",
+    "ticker": "NMDC.NS",
+    "date": "2026-12-02",
+    "Open": 68.75,
+    "High": 69.16000366210938,
+    "Low": 67.83999633789062,
+    "Close": 68.0999984741211,
+    "sma44": 70.17659065940164,
+    "sma100": 77.9773998260498,
+    "sma200": 81.620899848938,
+    "sma44_10d": 73.02272727272727,
+    "distanceFrom44": -3.3295922465819805,
+    "buyDistanceFrom44": -3.3295922465819805,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "NSLNISP",
+    "ticker": "NSLNISP.NS",
+    "date": "2026-12-02",
+    "Open": 38.61000061035156,
+    "High": 38.849998474121094,
+    "Low": 38.31999969482422,
+    "Close": 38.380001068115234,
+    "sma44": 39.61886371265758,
+    "sma100": 41.633700141906736,
+    "sma200": 41.84595008850098,
+    "sma44_10d": 40.512045340104535,
+    "distanceFrom44": -3.2783979552103992,
+    "buyDistanceFrom44": -3.2783979552103992,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "NTPCGREEN",
+    "ticker": "NTPCGREEN.NS",
+    "date": "2026-12-02",
+    "Open": 82.08000183105469,
+    "High": 82.08000183105469,
+    "Low": 81.5999984741211,
+    "Close": 81.73999786376953,
+    "sma44": 85.58499977805398,
+    "sma100": 88.81700019836425,
+    "sma200": 93.9366501235962,
+    "sma44_10d": 87.4668180292303,
+    "distanceFrom44": -4.65619128850514,
+    "buyDistanceFrom44": -4.65619128850514,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "NATIONALUM",
+    "ticker": "NATIONALUM.NS",
+    "date": "2026-12-02",
+    "Open": 304.1000061035156,
+    "High": 306.1499938964844,
+    "Low": 300.04998779296875,
+    "Close": 305.6499938964844,
+    "sma44": 319.04886280406606,
+    "sma100": 346.5434994506836,
+    "sma200": 366.9112496948242,
+    "sma44_10d": 331.07159077037466,
+    "distanceFrom44": -5.954848058106032,
+    "buyDistanceFrom44": -5.954848058106032,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "NAVA",
+    "ticker": "NAVA.NS",
+    "date": "2026-12-02",
+    "Open": 528.0,
+    "High": 531.0999755859375,
+    "Low": 524.25,
+    "Close": 527.3499755859375,
+    "sma44": 536.8000023581765,
+    "sma100": 554.1250039672851,
+    "sma200": 579.7150004577637,
+    "sma44_10d": 539.0954569036311,
+    "distanceFrom44": -2.3379288940096887,
+    "buyDistanceFrom44": -2.3379288940096887,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "NETWEB",
+    "ticker": "NETWEB.NS",
+    "date": "2026-12-02",
+    "Open": 4230.0,
+    "High": 4295.0,
+    "Low": 4202.0,
+    "Close": 4214.10009765625,
+    "sma44": 4364.4909335049715,
+    "sma100": 4603.236015625,
+    "sma200": 4238.523006591797,
+    "sma44_10d": 4492.811373623935,
+    "distanceFrom44": -3.7230214469590073,
+    "buyDistanceFrom44": -3.7230214469590073,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "NAM-INDIA",
+    "ticker": "NAM-INDIA.NS",
+    "date": "2026-12-02",
+    "Open": 984.7000122070312,
+    "High": 986.9500122070312,
+    "Low": 954.25,
+    "Close": 959.2000122070312,
+    "sma44": 1029.390907981179,
+    "sma100": 1112.5570031738282,
+    "sma200": 1060.6122512817383,
+    "sma44_10d": 1058.076133034446,
+    "distanceFrom44": -7.299550384464137,
+    "buyDistanceFrom44": -7.299550384464137,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "ONGC",
+    "ticker": "ONGC.NS",
+    "date": "2026-12-02",
+    "Open": 224.6199951171875,
+    "High": 225.8000030517578,
+    "Low": 220.75,
+    "Close": 221.07000732421875,
+    "sma44": 225.84613661332563,
+    "sma100": 233.41589965820313,
+    "sma200": 252.78554969787598,
+    "sma44_10d": 228.60363630814985,
+    "distanceFrom44": -2.2564639314821666,
+    "buyDistanceFrom44": -2.2564639314821666,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "OIL",
+    "ticker": "OIL.NS",
+    "date": "2026-12-02",
+    "Open": 444.79998779296875,
+    "High": 447.0,
+    "Low": 434.70001220703125,
+    "Close": 434.8500061035156,
+    "sma44": 446.18636322021484,
+    "sma100": 456.63499938964844,
+    "sma200": 462.0307498168945,
+    "sma44_10d": 457.0920444835316,
+    "distanceFrom44": -2.574339325452335,
+    "buyDistanceFrom44": -2.574339325452335,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "OLAELEC",
+    "ticker": "OLAELEC.NS",
+    "date": "2026-12-02",
+    "Open": 30.389999389648438,
+    "High": 30.399999618530273,
+    "Low": 29.399999618530273,
+    "Close": 29.510000228881836,
+    "sma44": 34.028328678824685,
+    "sma100": 36.66696462631226,
+    "sma200": 35.5860823726654,
+    "sma44_10d": 35.55378315665505,
+    "distanceFrom44": -13.601399892362476,
+    "buyDistanceFrom44": -13.601399892362476,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "OLECTRA",
+    "ticker": "OLECTRA.NS",
+    "date": "2026-12-02",
+    "Open": 986.9500122070312,
+    "High": 1010.0,
+    "Low": 982.4500122070312,
+    "Close": 991.0999755859375,
+    "sma44": 1030.292042125355,
+    "sma100": 1183.7744970703125,
+    "sma200": 1183.9149987792969,
+    "sma44_10d": 1079.4261335893111,
+    "distanceFrom44": -4.643540662473922,
+    "buyDistanceFrom44": -4.643540662473922,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "ONESOURCE",
+    "ticker": "ONESOURCE.NS",
+    "date": "2026-12-02",
+    "Open": 1558.0,
+    "High": 1559.0999755859375,
+    "Low": 1497.4000244140625,
+    "Close": 1498.4000244140625,
+    "sma44": 1528.3636391379616,
+    "sma100": 1563.227998046875,
+    "sma200": 1564.7434979248046,
+    "sma44_10d": 1532.6863597523081,
+    "distanceFrom44": -2.0259324372152276,
+    "buyDistanceFrom44": -2.0259324372152276,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "OFSS",
+    "ticker": "OFSS.NS",
+    "date": "2026-12-02",
+    "Open": 9660.0,
+    "High": 9710.0,
+    "Low": 9554.0,
+    "Close": 9670.0,
+    "sma44": 10051.53409090909,
+    "sma100": 10911.735,
+    "sma200": 9677.565,
+    "sma44_10d": 10443.454545454546,
+    "distanceFrom44": -4.949832397813536,
+    "buyDistanceFrom44": -4.949832397813536,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "PCBL",
+    "ticker": "PCBL.NS",
+    "date": "2026-12-02",
+    "Open": 271.79998779296875,
+    "High": 272.79998779296875,
+    "Low": 265.1000061035156,
+    "Close": 266.79998779296875,
+    "sma44": 291.0034082586115,
+    "sma100": 309.6939987182617,
+    "sma200": 299.17649925231933,
+    "sma44_10d": 306.47386446866125,
+    "distanceFrom44": -8.901408512740105,
+    "buyDistanceFrom44": -8.901408512740105,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "PIIND",
+    "ticker": "PIIND.NS",
+    "date": "2026-12-02",
+    "Open": 1662.0,
+    "High": 1679.800048828125,
+    "Low": 1628.0,
+    "Close": 1636.699951171875,
+    "sma44": 1958.5227272727273,
+    "sma100": 2283.4510083007813,
+    "sma200": 2605.4255102539064,
+    "sma44_10d": 2122.7000038840556,
+    "distanceFrom44": -16.8761241659414,
+    "buyDistanceFrom44": -16.8761241659414,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "PAGEIND",
+    "ticker": "PAGEIND.NS",
+    "date": "2026-12-02",
+    "Open": 31940.0,
+    "High": 31940.0,
+    "Low": 31320.0,
+    "Close": 31530.0,
+    "sma44": 34388.40909090909,
+    "sma100": 36281.25,
+    "sma200": 36213.9,
+    "sma44_10d": 35558.97727272727,
+    "distanceFrom44": -8.922800362172767,
+    "buyDistanceFrom44": -8.922800362172767,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "PARADEEP",
+    "ticker": "PARADEEP.NS",
+    "date": "2026-12-02",
+    "Open": 138.14999389648438,
+    "High": 138.6999969482422,
+    "Low": 136.5500030517578,
+    "Close": 138.11000061035156,
+    "sma44": 142.51681865345347,
+    "sma100": 146.57539993286133,
+    "sma200": 135.2084000015259,
+    "sma44_10d": 145.73590989546344,
+    "distanceFrom44": -4.186744875497594,
+    "buyDistanceFrom44": -4.186744875497594,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "PIRAMALFIN",
+    "ticker": "PIRAMALFIN.NS",
+    "date": "2026-12-02",
+    "Open": 1878.0,
+    "High": 1888.5,
+    "Low": 1811.300048828125,
+    "Close": 1833.5,
+    "sma44": 1988.4954528808594,
+    "sma100": 2083.9290002441408,
+    "sma200": 1985.509501953125,
+    "sma44_10d": 2046.7295476740057,
+    "distanceFrom44": -8.91102887844275,
+    "buyDistanceFrom44": -8.91102887844275,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "POLYMED",
+    "ticker": "POLYMED.NS",
+    "date": "2026-12-02",
+    "Open": 1581.800048828125,
+    "High": 1592.0,
+    "Low": 1562.0,
+    "Close": 1568.699951171875,
+    "sma44": 1591.3727278275924,
+    "sma100": 1663.2539978027344,
+    "sma200": 1551.1974993896483,
+    "sma44_10d": 1611.6749961159446,
+    "distanceFrom44": -1.845747844861556,
+    "buyDistanceFrom44": -1.845747844861556,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "POLYCAB",
+    "ticker": "POLYCAB.NS",
+    "date": "2026-12-02",
+    "Open": 7570.0,
+    "High": 7598.0,
+    "Low": 7456.0,
+    "Close": 7481.5,
+    "sma44": 7858.647727272727,
+    "sma100": 8441.205,
+    "sma200": 8473.47,
+    "sma44_10d": 8048.625,
+    "distanceFrom44": -5.123626115411362,
+    "buyDistanceFrom44": -5.123626115411362,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "PFC",
+    "ticker": "PFC.NS",
+    "date": "2026-12-02",
+    "Open": 330.5,
+    "High": 331.1499938964844,
+    "Low": 321.1000061035156,
+    "Close": 322.0,
+    "sma44": 328.14317946000534,
+    "sma100": 356.91549896240235,
+    "sma200": 392.2067488098144,
+    "sma44_10d": 331.506816517223,
+    "distanceFrom44": -2.1463720099500483,
+    "buyDistanceFrom44": -2.1463720099500483,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "PREMIERENE",
+    "ticker": "PREMIERENE.NS",
+    "date": "2026-12-02",
+    "Open": 831.0,
+    "High": 837.25,
+    "Low": 822.0499877929688,
+    "Close": 827.8499755859375,
+    "sma44": 869.326133034446,
+    "sma100": 949.3504986572266,
+    "sma200": 945.8557498168946,
+    "sma44_10d": 889.899999445135,
+    "distanceFrom44": -5.438251933880833,
+    "buyDistanceFrom44": -5.438251933880833,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "PFOCUS",
+    "ticker": "PFOCUS.NS",
+    "date": "2026-12-02",
+    "Open": 237.11000061035156,
+    "High": 242.32000732421875,
+    "Low": 229.11000061035156,
+    "Close": 231.25999450683594,
+    "sma44": 275.9893185008656,
+    "sma100": 287.2154997253418,
+    "sma200": 280.0241994476318,
+    "sma44_10d": 295.7227290760387,
+    "distanceFrom44": -16.985917478674807,
+    "buyDistanceFrom44": -16.985917478674807,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "RRKABEL",
+    "ticker": "RRKABEL.NS",
+    "date": "2026-12-02",
+    "Open": 1750.0,
+    "High": 1751.9000244140625,
+    "Low": 1690.0,
+    "Close": 1706.5999755859375,
+    "sma44": 2180.1681740500712,
+    "sma100": 2405.650993652344,
+    "sma200": 2078.470498046875,
+    "sma44_10d": 2327.6840848055754,
+    "distanceFrom44": -22.48304419284738,
+    "buyDistanceFrom44": -22.48304419284738,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "RECLTD",
+    "ticker": "RECLTD.NS",
+    "date": "2026-12-02",
+    "Open": 300.1000061035156,
+    "High": 300.54998779296875,
+    "Low": 293.70001220703125,
+    "Close": 294.1499938964844,
+    "sma44": 297.85568167946553,
+    "sma100": 320.200500793457,
+    "sma200": 334.30975021362303,
+    "sma44_10d": 300.92500097101384,
+    "distanceFrom44": -1.3951956360215956,
+    "buyDistanceFrom44": -1.3951956360215956,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "RHIM",
+    "ticker": "RHIM.NS",
+    "date": "2026-12-02",
+    "Open": 356.1499938964844,
+    "High": 360.1499938964844,
+    "Low": 354.95001220703125,
+    "Close": 359.1499938964844,
+    "sma44": 361.22613525390625,
+    "sma100": 376.1625,
+    "sma200": 386.20250030517576,
+    "sma44_10d": 366.74659104780716,
+    "distanceFrom44": -1.7374498781666192,
+    "buyDistanceFrom44": -1.7374498781666192,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "RITES",
+    "ticker": "RITES.NS",
+    "date": "2026-12-02",
+    "Open": 187.0,
+    "High": 187.00999450683594,
+    "Low": 184.60000610351562,
+    "Close": 185.02000427246094,
+    "sma44": 195.9047730185769,
+    "sma100": 207.8336003112793,
+    "sma200": 208.7030502319336,
+    "sma44_10d": 200.0665907426314,
+    "distanceFrom44": -5.770541850958,
+    "buyDistanceFrom44": -5.770541850958,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "RVNL",
+    "ticker": "RVNL.NS",
+    "date": "2026-12-02",
+    "Open": 192.0,
+    "High": 192.49000549316406,
+    "Low": 186.52999877929688,
+    "Close": 186.67999267578125,
+    "sma44": 192.36908999356356,
+    "sma100": 207.72289916992187,
+    "sma200": 240.70609992980957,
+    "sma44_10d": 196.23272635719994,
+    "distanceFrom44": -3.035358338734173,
+    "buyDistanceFrom44": -3.035358338734173,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "RAILTEL",
+    "ticker": "RAILTEL.NS",
+    "date": "2026-12-02",
+    "Open": 246.49000549316406,
+    "High": 248.5,
+    "Low": 242.1999969482422,
+    "Close": 242.5800018310547,
+    "sma44": 245.6372722278942,
+    "sma100": 265.61639801025393,
+    "sma200": 287.67874870300295,
+    "sma44_10d": 248.89227121526545,
+    "distanceFrom44": -1.3993296898619723,
+    "buyDistanceFrom44": -1.3993296898619723,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "REDINGTON",
+    "ticker": "REDINGTON.NS",
+    "date": "2026-12-02",
+    "Open": 318.0,
+    "High": 323.25,
+    "Low": 313.25,
+    "Close": 315.5,
+    "sma44": 360.49886460737747,
+    "sma100": 349.00100006103514,
+    "sma200": 293.4567497253418,
+    "sma44_10d": 376.0534113103693,
+    "distanceFrom44": -13.106522446010093,
+    "buyDistanceFrom44": -13.106522446010093,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "RPOWER",
+    "ticker": "RPOWER.NS",
+    "date": "2026-12-02",
+    "Open": 17.829999923706055,
+    "High": 17.850000381469727,
+    "Low": 17.280000686645508,
+    "Close": 17.399999618530273,
+    "sma44": 18.44659085707231,
+    "sma100": 20.93939998626709,
+    "sma200": 23.463399982452394,
+    "sma44_10d": 19.254318150607023,
+    "distanceFrom44": -6.324150513586835,
+    "buyDistanceFrom44": -6.324150513586835,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "SJVN",
+    "ticker": "SJVN.NS",
+    "date": "2026-12-02",
+    "Open": 55.2599983215332,
+    "High": 55.59000015258789,
+    "Low": 54.25,
+    "Close": 54.349998474121094,
+    "sma44": 55.16431834480979,
+    "sma100": 61.673099975585934,
+    "sma200": 67.59090007781982,
+    "sma44_10d": 57.12090934406627,
+    "distanceFrom44": -1.6574451969020298,
+    "buyDistanceFrom44": -1.6574451969020298,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "SHRIPISTON",
+    "ticker": "SHRIPISTON.NS",
+    "date": "2026-12-02",
+    "Open": 4320.5,
+    "High": 4373.7001953125,
+    "Low": 4275.39990234375,
+    "Close": 4309.7998046875,
+    "sma44": 4370.115900213068,
+    "sma100": 4395.315986328125,
+    "sma200": 3883.1244934082033,
+    "sma44_10d": 4415.511341441761,
+    "distanceFrom44": -2.1673566567124714,
+    "buyDistanceFrom44": -2.1673566567124714,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "SAGILITY",
+    "ticker": "SAGILITY.NS",
+    "date": "2026-12-02",
+    "Open": 44.52000045776367,
+    "High": 44.650001525878906,
+    "Low": 43.5,
+    "Close": 43.52000045776367,
+    "sma44": 44.25545467029918,
+    "sma100": 44.025100021362306,
+    "sma200": 42.755750007629395,
+    "sma44_10d": 44.22590923309326,
+    "distanceFrom44": -1.7070317680097924,
+    "buyDistanceFrom44": -1.7070317680097924,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": true,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "SAMMAANCAP",
+    "ticker": "SAMMAANCAP.NS",
+    "date": "2026-12-02",
+    "Open": 119.76000213623047,
+    "High": 119.76000213623047,
+    "Low": 116.0,
+    "Close": 116.1500015258789,
+    "sma44": 127.52954587069425,
+    "sma100": 142.8575003051758,
+    "sma200": 149.084400100708,
+    "sma44_10d": 131.9704549962824,
+    "distanceFrom44": -9.040686055907688,
+    "buyDistanceFrom44": -9.040686055907688,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "SCHNEIDER",
+    "ticker": "SCHNEIDER.NS",
+    "date": "2026-12-02",
+    "Open": 1135.0,
+    "High": 1143.800048828125,
+    "Low": 1099.5,
+    "Close": 1105.300048828125,
+    "sma44": 1126.0068165172231,
+    "sma100": 1215.524002685547,
+    "sma200": 1155.8742517089843,
+    "sma44_10d": 1166.995450106534,
+    "distanceFrom44": -2.3540547116055244,
+    "buyDistanceFrom44": -2.3540547116055244,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "SCI",
+    "ticker": "SCI.NS",
+    "date": "2026-12-02",
+    "Open": 254.0,
+    "High": 254.0,
+    "Low": 248.5,
+    "Close": 249.3000030517578,
+    "sma44": 264.5924984325062,
+    "sma100": 276.84169967651366,
+    "sma200": 279.1522991943359,
+    "sma44_10d": 269.7693162397905,
+    "distanceFrom44": -6.081993453269108,
+    "buyDistanceFrom44": -6.081993453269108,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "SHRIRAMFIN",
+    "ticker": "SHRIRAMFIN.NS",
+    "date": "2026-12-02",
+    "Open": 919.0,
+    "High": 924.9000244140625,
+    "Low": 905.3499755859375,
+    "Close": 921.0,
+    "sma44": 934.7795465642756,
+    "sma100": 1005.373999633789,
+    "sma200": 998.5330001831055,
+    "sma44_10d": 944.7249991677024,
+    "distanceFrom44": -3.148289999123821,
+    "buyDistanceFrom44": -3.148289999123821,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "SAIL",
+    "ticker": "SAIL.NS",
+    "date": "2026-12-02",
+    "Open": 160.14999389648438,
+    "High": 162.58999633789062,
+    "Low": 160.14999389648438,
+    "Close": 161.2899932861328,
+    "sma44": 169.9331817626953,
+    "sma100": 173.0940997314453,
+    "sma200": 172.8484499359131,
+    "sma44_10d": 173.27363655783913,
+    "distanceFrom44": -5.7570792029732925,
+    "buyDistanceFrom44": -5.7570792029732925,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "STLTECH",
+    "ticker": "STLTECH.NS",
+    "date": "2026-12-02",
+    "Open": 655.0,
+    "High": 668.7000122070312,
+    "Low": 645.0,
+    "Close": 662.25,
+    "sma44": 799.5931854248047,
+    "sma100": 725.1485025024414,
+    "sma200": 536.6435507965087,
+    "sma44_10d": 847.7534124200994,
+    "distanceFrom44": -19.33397985910461,
+    "buyDistanceFrom44": -19.33397985910461,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": true,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "SUMICHEM",
+    "ticker": "SUMICHEM.NS",
+    "date": "2026-12-02",
+    "Open": 340.25,
+    "High": 348.54998779296875,
+    "Low": 337.79998779296875,
+    "Close": 346.6000061035156,
+    "sma44": 365.8397743918679,
+    "sma100": 448.1600015258789,
+    "sma200": 440.7357499694824,
+    "sma44_10d": 393.0852293534712,
+    "distanceFrom44": -7.664499204743224,
+    "buyDistanceFrom44": -7.664499204743224,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "SUNDARMFIN",
+    "ticker": "SUNDARMFIN.NS",
+    "date": "2026-12-02",
+    "Open": 4220.2998046875,
+    "High": 4249.89990234375,
+    "Low": 4160.0,
+    "Close": 4172.89990234375,
+    "sma44": 4210.1499800248575,
+    "sma100": 4415.324995117187,
+    "sma200": 4597.83,
+    "sma44_10d": 4300.249977805398,
+    "distanceFrom44": -1.191168491925354,
+    "buyDistanceFrom44": -1.191168491925354,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "SUPREMEIND",
+    "ticker": "SUPREMEIND.NS",
+    "date": "2026-12-02",
+    "Open": 3300.0,
+    "High": 3304.39990234375,
+    "Low": 3222.0,
+    "Close": 3238.5,
+    "sma44": 3355.6477217240767,
+    "sma100": 3423.9949926757813,
+    "sma200": 3548.510986328125,
+    "sma44_10d": 3405.990900213068,
+    "distanceFrom44": -3.9827697305309107,
+    "buyDistanceFrom44": -3.9827697305309107,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "SUZLON",
+    "ticker": "SUZLON.NS",
+    "date": "2026-12-02",
+    "Open": 36.54999923706055,
+    "High": 36.560001373291016,
+    "Low": 35.70000076293945,
+    "Close": 35.81999969482422,
+    "sma44": 37.91840926083651,
+    "sma100": 43.31889999389649,
+    "sma200": 46.6626000213623,
+    "sma44_10d": 39.31318187713623,
+    "distanceFrom44": -5.850478807369985,
+    "buyDistanceFrom44": -5.850478807369985,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "SWANCORP",
+    "ticker": "SWANCORP.NS",
+    "date": "2026-12-02",
+    "Open": 233.27000427246094,
+    "High": 234.4199981689453,
+    "Low": 229.27999877929688,
+    "Close": 229.8000030517578,
+    "sma44": 248.76931936090642,
+    "sma100": 279.2140003967285,
+    "sma200": 309.8280007171631,
+    "sma44_10d": 263.98750201138586,
+    "distanceFrom44": -7.834294289857779,
+    "buyDistanceFrom44": -7.834294289857779,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "SWIGGY",
+    "ticker": "SWIGGY.NS",
+    "date": "2026-12-02",
+    "Open": 192.5,
+    "High": 195.3000030517578,
+    "Low": 189.30999755859375,
+    "Close": 193.2100067138672,
+    "sma44": 204.20340832796964,
+    "sma100": 244.6482992553711,
+    "sma200": 260.4863991546631,
+    "sma44_10d": 225.06068142977628,
+    "distanceFrom44": -7.293419287818981,
+    "buyDistanceFrom44": -7.293419287818981,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": true
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "TBOTEK",
+    "ticker": "TBOTEK.NS",
+    "date": "2026-12-02",
+    "Open": 1573.0,
+    "High": 1573.0,
+    "Low": 1555.4000244140625,
+    "Close": 1565.0,
+    "sma44": 1594.6318192915483,
+    "sma100": 1604.7729943847655,
+    "sma200": 1438.886499633789,
+    "sma44_10d": 1625.8159068714488,
+    "distanceFrom44": -2.460241568170596,
+    "buyDistanceFrom44": -2.460241568170596,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "TDPOWERSYS",
+    "ticker": "TDPOWERSYS.NS",
+    "date": "2026-12-02",
+    "Open": 675.5,
+    "High": 683.7999877929688,
+    "Low": 650.0,
+    "Close": 654.0499877929688,
+    "sma44": 696.8681848699397,
+    "sma100": 684.8279986572265,
+    "sma200": 606.2714991760254,
+    "sma44_10d": 723.5943228981712,
+    "distanceFrom44": -6.725545216085161,
+    "buyDistanceFrom44": -6.725545216085161,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "TMPV",
+    "ticker": "TMPV.NS",
+    "date": "2026-12-02",
+    "Open": 269.79998779296875,
+    "High": 270.29998779296875,
+    "Low": 263.20001220703125,
+    "Close": 263.8999938964844,
+    "sma44": 275.09204691106623,
+    "sma100": 301.8645002746582,
+    "sma200": 328.4717507171631,
+    "sma44_10d": 284.03636446866125,
+    "distanceFrom44": -4.322929302234435,
+    "buyDistanceFrom44": -4.322929302234435,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "TATAPOWER",
+    "ticker": "TATAPOWER.NS",
+    "date": "2026-12-02",
+    "Open": 330.1000061035156,
+    "High": 332.79998779296875,
+    "Low": 325.6000061035156,
+    "Close": 325.6499938964844,
+    "sma44": 345.5704526034269,
+    "sma100": 360.7294989013672,
+    "sma200": 380.7179998779297,
+    "sma44_10d": 354.09090701016515,
+    "distanceFrom44": -5.778979756359304,
+    "buyDistanceFrom44": -5.778979756359304,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "TATASTEEL",
+    "ticker": "TATASTEEL.NS",
+    "date": "2026-12-02",
+    "Open": 163.0,
+    "High": 163.6699981689453,
+    "Low": 160.2100067138672,
+    "Close": 161.1999969482422,
+    "sma44": 175.33977300470525,
+    "sma100": 181.53500045776366,
+    "sma200": 192.3823504638672,
+    "sma44_10d": 179.43113639137962,
+    "distanceFrom44": -8.62882735135745,
+    "buyDistanceFrom44": -8.62882735135745,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "TTML",
+    "ticker": "TTML.NS",
+    "date": "2026-12-02",
+    "Open": 33.0,
+    "High": 33.0,
+    "Low": 32.099998474121094,
+    "Close": 32.25,
+    "sma44": 35.48636384443803,
+    "sma100": 37.053200035095216,
+    "sma200": 39.466650066375735,
+    "sma44_10d": 35.80227279663086,
+    "distanceFrom44": -9.542722903822398,
+    "buyDistanceFrom44": -9.542722903822398,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "TEGA",
+    "ticker": "TEGA.NS",
+    "date": "2026-12-02",
+    "Open": 1616.5999755859375,
+    "High": 1619.199951171875,
+    "Low": 1589.0,
+    "Close": 1613.5999755859375,
+    "sma44": 1788.9318154074929,
+    "sma100": 1723.9819982910155,
+    "sma200": 1714.5584985351563,
+    "sma44_10d": 1864.8772693980825,
+    "distanceFrom44": -11.176044480038005,
+    "buyDistanceFrom44": -11.176044480038005,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "TENNIND",
+    "ticker": "TENNIND.NS",
+    "date": "2026-12-02",
+    "Open": 448.20001220703125,
+    "High": 454.5,
+    "Low": 442.70001220703125,
+    "Close": 443.95001220703125,
+    "sma44": 456.57613650235265,
+    "sma100": 504.3130010986328,
+    "sma200": 539.4195016479492,
+    "sma44_10d": 472.34545343572444,
+    "distanceFrom44": -3.0391698527261757,
+    "buyDistanceFrom44": -3.0391698527261757,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "THANGAMAYL",
+    "ticker": "THANGAMAYL.NS",
+    "date": "2026-12-02",
+    "Open": 3846.39990234375,
+    "High": 3848.199951171875,
+    "Low": 3738.0,
+    "Close": 3741.60009765625,
+    "sma44": 4472.0204523259945,
+    "sma100": 5113.953999023437,
+    "sma200": 4690.170009765625,
+    "sma44_10d": 4740.10908647017,
+    "distanceFrom44": -16.41362020033281,
+    "buyDistanceFrom44": -16.41362020033281,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "NIACL",
+    "ticker": "NIACL.NS",
+    "date": "2026-12-02",
+    "Open": 149.5500030517578,
+    "High": 149.5500030517578,
+    "Low": 145.89999389648438,
+    "Close": 146.5,
+    "sma44": 161.45886334505948,
+    "sma100": 174.25240005493163,
+    "sma200": 165.06849994659424,
+    "sma44_10d": 170.1197728243741,
+    "distanceFrom44": -9.636429444770522,
+    "buyDistanceFrom44": -9.636429444770522,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "THERMAX",
+    "ticker": "THERMAX.NS",
+    "date": "2026-12-02",
+    "Open": 2725.0,
+    "High": 2729.800048828125,
+    "Low": 2676.199951171875,
+    "Close": 2687.5,
+    "sma44": 3054.6159113103695,
+    "sma100": 3624.6619970703123,
+    "sma200": 3787.4479931640626,
+    "sma44_10d": 3245.652266068892,
+    "distanceFrom44": -12.388331990851231,
+    "buyDistanceFrom44": -12.388331990851231,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "TORNTPOWER",
+    "ticker": "TORNTPOWER.NS",
+    "date": "2026-12-02",
+    "Open": 1181.699951171875,
+    "High": 1189.4000244140625,
+    "Low": 1169.199951171875,
+    "Close": 1178.0999755859375,
+    "sma44": 1209.8727278275924,
+    "sma100": 1276.6080017089844,
+    "sma200": 1382.8750024414062,
+    "sma44_10d": 1228.8477311567826,
+    "distanceFrom44": -3.3617401004441216,
+    "buyDistanceFrom44": -3.3617401004441216,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "TARIL",
+    "ticker": "TARIL.NS",
+    "date": "2026-12-02",
+    "Open": 301.5,
+    "High": 306.5,
+    "Low": 299.04998779296875,
+    "Close": 300.0,
+    "sma44": 302.4897724498402,
+    "sma100": 302.165,
+    "sma200": 304.1965495300293,
+    "sma44_10d": 298.9795448996804,
+    "distanceFrom44": -1.1371573422178538,
+    "buyDistanceFrom44": -1.1371573422178538,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": true,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "TRITURBINE",
+    "ticker": "TRITURBINE.NS",
+    "date": "2026-12-02",
+    "Open": 465.0,
+    "High": 469.45001220703125,
+    "Low": 453.8999938964844,
+    "Close": 459.70001220703125,
+    "sma44": 492.37613539262253,
+    "sma100": 548.105499572754,
+    "sma200": 555.9897502136231,
+    "sma44_10d": 513.8499984741211,
+    "distanceFrom44": -7.814379847117725,
+    "buyDistanceFrom44": -7.814379847117725,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "UTIAMC",
+    "ticker": "UTIAMC.NS",
+    "date": "2026-12-02",
+    "Open": 847.5499877929688,
+    "High": 851.75,
+    "Low": 841.0999755859375,
+    "Close": 842.0,
+    "sma44": 851.8329551003196,
+    "sma100": 885.5489990234375,
+    "sma200": 930.0342498779297,
+    "sma44_10d": 866.6170460094105,
+    "distanceFrom44": -1.2599864151907725,
+    "buyDistanceFrom44": -1.2599864151907725,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "USHAMART",
+    "ticker": "USHAMART.NS",
+    "date": "2026-12-02",
+    "Open": 456.8500061035156,
+    "High": 456.8999938964844,
+    "Low": 446.20001220703125,
+    "Close": 454.0,
+    "sma44": 479.40908882834697,
+    "sma100": 492.2594998168945,
+    "sma200": 471.0694990539551,
+    "sma44_10d": 490.3488623879173,
+    "distanceFrom44": -6.927085321322779,
+    "buyDistanceFrom44": -6.927085321322779,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "VBL",
+    "ticker": "VBL.NS",
+    "date": "2026-12-02",
+    "Open": 430.0,
+    "High": 430.0,
+    "Low": 423.45001220703125,
+    "Close": 424.20001220703125,
+    "sma44": 425.7909067327326,
+    "sma100": 431.6424996948242,
+    "sma200": 454.0892497253418,
+    "sma44_10d": 424.53181596235794,
+    "distanceFrom44": -0.5497756031625944,
+    "buyDistanceFrom44": -0.5497756031625944,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": true,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "VEDL",
+    "ticker": "VEDL.NS",
+    "date": "2026-12-02",
+    "Open": 241.8699951171875,
+    "High": 241.8699951171875,
+    "Low": 235.7100067138672,
+    "Close": 238.00999450683594,
+    "sma44": 248.31090823086825,
+    "sma100": 259.8498002624512,
+    "sma200": 390.08014961242674,
+    "sma44_10d": 253.4611369046298,
+    "distanceFrom44": -5.07464678325179,
+    "buyDistanceFrom44": -5.07464678325179,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "VMM",
+    "ticker": "VMM.NS",
+    "date": "2026-12-02",
+    "Open": 97.79000091552734,
+    "High": 97.79000091552734,
+    "Low": 93.5199966430664,
+    "Close": 93.56999969482422,
+    "sma44": 94.3456819707697,
+    "sma100": 101.93250007629395,
+    "sma200": 109.70380001068115,
+    "sma44_10d": 96.18409070101652,
+    "distanceFrom44": -0.8751702361525227,
+    "buyDistanceFrom44": -0.8751702361525227,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "IDEA",
+    "ticker": "IDEA.NS",
+    "date": "2026-12-02",
+    "Open": 11.989999771118164,
+    "High": 12.079999923706055,
+    "Low": 11.630000114440918,
+    "Close": 11.65999984741211,
+    "sma44": 12.371590939435093,
+    "sma100": 13.248600025177002,
+    "sma200": 12.464000029563904,
+    "sma44_10d": 12.930454622615468,
+    "distanceFrom44": -5.994304440104914,
+    "buyDistanceFrom44": -5.994304440104914,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "WAAREEENER",
+    "ticker": "WAAREEENER.NS",
+    "date": "2026-12-02",
+    "Open": 2390.0,
+    "High": 2393.300048828125,
+    "Low": 2352.199951171875,
+    "Close": 2358.699951171875,
+    "sma44": 2403.090897993608,
+    "sma100": 2548.5919921875,
+    "sma200": 2801.7055029296876,
+    "sma44_10d": 2430.3295399058948,
+    "distanceFrom44": -2.1177287494294483,
+    "buyDistanceFrom44": -2.1177287494294483,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "WELCORP",
+    "ticker": "WELCORP.NS",
+    "date": "2026-12-02",
+    "Open": 2375.0,
+    "High": 2433.0,
+    "Low": 2353.5,
+    "Close": 2361.699951171875,
+    "sma44": 2428.722722833807,
+    "sma100": 2245.131002197266,
+    "sma200": 1683.6417523193359,
+    "sma44_10d": 2518.8977272727275,
+    "distanceFrom44": -3.0972132852628786,
+    "buyDistanceFrom44": -3.0972132852628786,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "WHIRLPOOL",
+    "ticker": "WHIRLPOOL.NS",
+    "date": "2026-12-02",
+    "Open": 811.2000122070312,
+    "High": 814.7000122070312,
+    "Low": 805.0,
+    "Close": 809.5,
+    "sma44": 829.3624988902699,
+    "sma100": 806.5805017089843,
+    "sma200": 833.4682510375976,
+    "sma44_10d": 822.4829559326172,
+    "distanceFrom44": -2.9374970441595982,
+    "buyDistanceFrom44": -2.9374970441595982,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": true,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": true,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "YESBANK",
+    "ticker": "YESBANK.NS",
+    "date": "2026-12-02",
+    "Open": 17.81999969482422,
+    "High": 17.81999969482422,
+    "Low": 17.489999771118164,
+    "Close": 17.5,
+    "sma44": 17.98431821302934,
+    "sma100": 20.724300022125245,
+    "sma200": 21.006100015640257,
+    "sma44_10d": 19.185681863264605,
+    "distanceFrom44": -2.7486081821720076,
+    "buyDistanceFrom44": -2.7486081821720076,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "ZFCVINDIA",
+    "ticker": "ZFCVINDIA.NS",
+    "date": "2026-12-02",
+    "Open": 2200.0,
+    "High": 2200.0,
+    "Low": 2138.5,
+    "Close": 2143.300048828125,
+    "sma44": 2190.7295476740055,
+    "sma100": 2353.795,
+    "sma200": 2399.788828125,
+    "sma44_10d": 2241.5886285955257,
+    "distanceFrom44": -2.3841166395669355,
+    "buyDistanceFrom44": -2.3841166395669355,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "ZEEL",
+    "ticker": "ZEEL.NS",
+    "date": "2026-12-02",
+    "Open": 67.8499984741211,
+    "High": 68.05000305175781,
+    "Low": 66.76000213623047,
+    "Close": 67.0199966430664,
+    "sma44": 69.80704550309615,
+    "sma100": 84.5893000793457,
+    "sma200": 87.73399997711182,
+    "sma44_10d": 71.94295467029919,
+    "distanceFrom44": -4.364951051725196,
+    "buyDistanceFrom44": -4.364951051725196,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": false,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "ZYDUSWELL",
+    "ticker": "ZYDUSWELL.NS",
+    "date": "2026-12-02",
+    "Open": 452.0,
+    "High": 454.20001220703125,
+    "Low": 447.6000061035156,
+    "Close": 449.1000061035156,
+    "sma44": 479.7147736982866,
+    "sma100": 515.296501159668,
+    "sma200": 495.11600021362307,
+    "sma44_10d": 497.79886488481003,
+    "distanceFrom44": -6.694554630283145,
+    "buyDistanceFrom44": -6.694554630283145,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
+    "symbol": "ECLERX",
+    "ticker": "ECLERX.NS",
+    "date": "2026-12-02",
+    "Open": 1539.0,
+    "High": 1540.9000244140625,
+    "Low": 1515.5,
+    "Close": 1533.699951171875,
+    "sma44": 1715.7795465642755,
+    "sma100": 1798.6009997558594,
+    "sma200": 1669.1125,
+    "sma44_10d": 1810.1999955610795,
+    "distanceFrom44": -11.672801844812808,
+    "buyDistanceFrom44": -11.672801844812808,
+    "signal": "SELL",
+    "buy": false,
+    "sell": true,
+    "buyChecks": {
+      "44 SMA rising": false,
+      "Low within 1% of 44 SMA": true,
+      "Close above 44 SMA": false,
+      "44 SMA above 100 SMA": false,
+      "100 SMA above 200 SMA": true,
+      "Green candle": false
+    },
+    "sellChecks": {
+      "Close below 44 SMA": true
+    }
+  },
+  {
     "symbol": "AIIL",
     "ticker": "AIIL.NS",
     "date": "2026-11-27",
